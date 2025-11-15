@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --asana-primary: #3a258e;
+  --asana-secondary: #5e6ad2;
+  --asana-accent: #ff8f00;
+  --asana-background: #f8f9fb;
+  --asana-surface: #ffffff;
+  --asana-border: #e0e0e0;
+}
+
+@layer base {
+  body {
+    @apply bg-asana-background text-asana-text-primary;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-asana-primary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-asana-secondary text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition-colors;
+  }
+  
+  .card {
+    @apply bg-asana-surface rounded-xl shadow-sm border border-asana-border p-4;
+  }
+}
+
